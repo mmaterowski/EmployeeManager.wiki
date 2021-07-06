@@ -1,0 +1,1 @@
+Simple CRUD written in AngularJS, during first hands-on work experience during Internship at ADT 
